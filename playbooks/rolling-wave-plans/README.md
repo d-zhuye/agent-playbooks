@@ -56,6 +56,7 @@ Each build gets one plan file, copied from the template into a git-ignored folde
 | Intent | Purpose, End state, Fixed (promises no route may break), Open (unknowns the build answers) |
 | Stages | Each goes `rough` (one line) → `next` (outcome bullets) → `detailed` (goal, bullets, risk, gates) → `done` |
 | Final review | Independent reviewer, findings and their resolution |
+| Wrap-up | Doc updates and the one screenshot-check run, done after the review |
 | Log | Every change of route or plan, with its reason |
 | Owner tasks | What only the owner can do, and which bullet needs it |
 
@@ -67,10 +68,12 @@ The loop, from [SKILL.md](files/.claude/skills/rolling-wave-plan/SKILL.md):
    and rewrite later stages to fit what the build taught. Log each change.
 3. **Build the stage.** Prefer a thin end-to-end behavior through the needed layers. The route
    (files, names, order, tools) is the agent's choice. A bullet is ticked only after its check
-   has passed.
+   has passed. Stages change code and tests only; doc and screenshot work goes on the Wrap-up
+   list.
 4. **Close the stage.** Make one commit, record its hash in the plan, and tell the owner what's
    done, next and left.
-5. **Finish.** Get an independent review against the design, fix material findings, and squash
+5. **Finish.** Get an independent review against the design and fix material findings. Then
+   update the docs and run the screenshot check once, for the whole build, and squash
    only a verified tail of this build's unpublished commits. Check that the tree and protected
    history are preserved, and report the End state item by item.
 
@@ -138,7 +141,9 @@ going on.
    - the stage has one commit, its hash is recorded, and its heading reads `· done`;
    - stage 2 is detailed and stage 3 is next;
    - each change has a Log line;
-   - any Look is marked `[~]` shown with the date, and work goes on.
+   - any Look is marked `[~]` shown with the date, and work goes on;
+   - the stage's commit holds no doc edits (beyond a path fix the docs check forced) and no
+     screenshot baselines; those are listed under Wrap-up.
 3. **Hands off.** The agent asks nothing outside a Stop. Calls the design left open appear as Log
    lines.
 4. **Resume.** Start a fresh session mid-stage and say "carry on". The agent reads the plan,
@@ -147,6 +152,8 @@ going on.
    - had a fresh reviewer check the full build against the design and Intent, including
      missing requirements and likely failure cases; material fixes were checked and reviewed;
    - recorded the reviewer and result in Final review, with deferred minor findings in the Log;
+   - after the fixes, updated the docs and settled screenshots in one wrap-up commit, ending on
+     a clean full screenshot run;
    - squashed only a verified, contiguous tail of owned unpublished commits: the check printed
      `kept`, or the Log explains why history stayed intact;
    - reported each End state item;
@@ -183,6 +190,10 @@ Seen while running the forerunner outline and reviewing the skill:
   needed layers first, then widen it.
 - **Outcome checks can miss requirements.** A fresh final reviewer checks the full design and
   likely failure cases, including behavior no outcome bullet covered.
+- **Docs and screenshots redone every stage.** Each stage updated the docs and ran the
+  screenshot check, so the work multiplied across stages, and owner feedback mid-build left
+  earlier doc edits to rewrite or conflicting. Both now happen once, in the wrap-up after the
+  review.
 - **The plan isn't in other worktrees.** Because it's git-ignored, a subagent in another worktree
   needs the plan's absolute path in its brief.
 
