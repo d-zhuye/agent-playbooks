@@ -14,6 +14,15 @@ a check could confirm it. Prefer thin end-to-end stages, each connecting the lay
 one observable behavior and its checks. Build the smallest complete path first, then widen it.
 A necessary preparatory stage names the behavior it enables and has its own check.
 
+**Docs and screenshots wait for the wrap-up.** Stages change code and tests only. Design docs,
+mockup references, release checklists, screenshot-check runs and baseline approvals all happen
+once, in the wrap-up (step 5), after the review and its fixes. Later stages and unplanned
+iterations keep changing what those describe, so writing them per stage means doing them again,
+or merging edits that conflict. For project rules that say to update docs or commit screenshots
+"with the change", the whole build is the change. The one exception: if a docs check runs on
+every commit (TODO(project): yours, if any), when a stage deletes or renames a file a doc points
+to, fix only that path.
+
 ## 1. Write the plan
 
 Copy [template.md](template.md) to `.superpowers/plans/<yyyy-mm-dd>-<feature>.md`
@@ -34,7 +43,8 @@ since work may have landed after the last tick. Then carry on at step 3.
 At the start of each stage:
 
 - Make this stage detailed. Give it a one-sentence goal, its outcome bullets, the main risk with
-  its first sign, and a **Look** if Gates calls for one.
+  its first sign, and a **Look** if Gates calls for one. A doc or screenshot bullet doesn't go in
+  a stage: add it to the plan's Wrap-up list instead.
 - Write the exact steps of any one-way step in it (see Gates).
 - Make the stage after it next, with its outcome bullets.
 - Re-read the rough stages against what the build has taught you. Rewrite, merge, add or drop
@@ -46,7 +56,9 @@ Done when exactly one stage is detailed and every change has a Log line.
 
 ## 3. Build the stage
 
-Where Fixed or the design makes a promise a test can hold, write that test first.
+Where Fixed or the design makes a promise a test can hold, write that test first. Check visual
+work with the dev server or one-off screenshots of the screens it touches, not screenshot-check
+runs or baseline approvals.
 
 - **Ticking:** tick a bullet `[x]` once you have run its check and seen it pass. Partial work
   stays `[~]`, with what is missing written on the bullet.
@@ -73,7 +85,7 @@ the stage's commit, and its Log lines when it has any. Then roll the wave for th
 ## 5. Finish
 
 When the last stage closes, or on reaching a Stop that guards the merge if that comes first,
-finish the review, history and checks below before asking at the Stop.
+finish the review, wrap-up, history and checks below before asking at the Stop.
 
 **Independent review.** Have a fresh-context subagent or another reviewer who did not implement
 the build inspect the full diff from Base against the agreed design and Intent. Give them the
@@ -83,6 +95,14 @@ Fix material findings, verify the fixes, and have the changed parts reviewed aga
 report deferred minor findings. Record the reviewer and result in the plan's Final review
 section; tick it only after the review and fixes are complete. If an independent reviewer is
 unavailable, do the remaining work and report that review is still outstanding before merge.
+
+**Wrap-up: docs, then screenshots.** Once the review's fixes are in, work through the plan's
+Wrap-up list. Bring every doc the build changed into line with the code (TODO(project): which
+docs, such as design files, mockup references and release checklists). Then run the screenshot
+check once (TODO(project): the command, or drop this if the project has none): name the screens
+the whole build should have changed, approve those, fix any you didn't expect, and finish on a
+clean full run. Commit the docs and approved screenshots as one wrap-up commit and record its
+hash under Wrap-up. Tick the list only after that clean run.
 
 **Squash only owned, unpublished history.** Start from a clean `git status`. Compare
 `git log --oneline <Base>..HEAD` with the plan's recorded commit hashes. Refresh relevant remote
@@ -113,7 +133,8 @@ remains ancestral. Log the replacement hashes and any history left intact. Then:
 - List each Look the owner has yet to answer.
 - Run the checks for handing back a change set (TODO(project): the command, such as
   `npm run check:quick`), and read their output before saying anything passed.
-- When the work ships, move what lasts into the design docs (TODO(project): where), move open
+- When the work ships, move anything from the plan that should last and isn't in the design
+  docs yet into them (TODO(project): where), move open
   Owner tasks to the project's open-items list (TODO(project): which file), and delete the plan.
 
 ## Gates

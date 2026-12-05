@@ -45,6 +45,14 @@ Goal: <one sentence>
 - [ ] Independent review of the full build against the design and Intent, including missing requirements and likely failure cases
 - Reviewer and result: <who reviewed, findings and their resolution; deferred items go in the Log>
 
+## Wrap-up
+
+Docs and screenshots for the whole build, done once, after the review's fixes. Stages add to this list as they go.
+
+- [ ] <doc to update, and what changes in it>
+- [ ] One screenshot-check run: the screens expected to change are approved, and a full run comes back clean
+- Commit: <hash>
+
 ## Log
 
 - <yyyy-mm-dd>: <what changed in the route or the plan, and why>
