@@ -40,3 +40,4 @@
 - 2026-11-25 · while-we-wait-christmas-prompts · worked · The event content check passed directly, and rerunning the quick tier outside the sandbox cleared the content-pipeline subprocess failures with all 998 tests passing.
 - 2026-11-25 · while-we-wait · worked · Running the quick tier before fast-forwarding main let Jest select 998 tests against the old main; all passed, and a content check against the same commit verified ID retention.
 - 2026-12-04 · while-we-wait · changed · Related content tests passed outside the sandbox after its pipe restrictions blocked the existing subprocesses from capturing output.
+- 2026-12-04 · while-we-wait · changed · The free Food Trivia update passed typecheck and lint, and its 1,420 changed tests passed outside the sandbox with two workers after the default worker count timed out in UI tests.
