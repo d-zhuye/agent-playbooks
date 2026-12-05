@@ -10,8 +10,10 @@ can follow it as a plain file.
 
 **Status: unproven.** The owner asked for this playbook directly. It grew out of the journal
 entry "Detailed plans lock builds into early guesses", now folded in here, and one project's
-build run from a plain stage outline. The skill itself hasn't run a full build yet, so the
-figures below come from that outline.
+build run from a plain stage outline. Since then the skill has run about 20 builds, all in one
+project (see `notes/rolling-wave-plans.md`): mostly `worked`, and in several the independent
+final review caught faults the stage checks missed. It stays unproven until a second project
+has used it. The figures in section 1 still come from the outline.
 
 **Adopt it when** a design is agreed and the build will take more than one sitting. This matters
 most with superpowers, whose brainstorming hands off to writing-plans by default. Skip it for a
@@ -76,6 +78,9 @@ The loop, from [SKILL.md](files/.claude/skills/rolling-wave-plan/SKILL.md):
    update the docs and run the screenshot check once, for the whole build, and squash
    only a verified tail of this build's unpublished commits. Check that the tree and protected
    history are preserved, and report the End state item by item.
+
+When the owner asks for the plan only, step 1 ends once the plan is written: stage 1 is
+detailed but not started, and the Log says so.
 
 Gates are tick-box lines, so the plan records when each was passed:
 
