@@ -53,3 +53,4 @@
 - 2026-11-25 · while-we-wait-christmas-prompts · changed · The standard Riddles deck walk deals regular cards, so a separate walk turned on Christmas and checked all 49 seasonal reveals at each of the three phone sizes.
 - 2026-12-04 · while-we-wait · skipped · The owner asked to stop the browser checks for the free Food Trivia copy update, so the runs were canceled before completion and no screenshots were updated.
 - 2026-12-06 · while-we-wait · skipped · Stopped the full visual run and kept the screenshot baselines untouched after the owner asked to skip screenshot checks.
+- 2026-12-06 · while-we-wait · skipped · The owner requested an Animals Trivia editorial pass without screenshot runs, so this pass used content validation and decoded character counts.
