@@ -41,3 +41,4 @@
 - 2026-11-25 · while-we-wait · worked · Running the quick tier before fast-forwarding main let Jest select 998 tests against the old main; all passed, and a content check against the same commit verified ID retention.
 - 2026-12-04 · while-we-wait · changed · Related content tests passed outside the sandbox after its pipe restrictions blocked the existing subprocesses from capturing output.
 - 2026-12-04 · while-we-wait · changed · The free Food Trivia update passed typecheck and lint, and its 1,420 changed tests passed outside the sandbox with two workers after the default worker count timed out in UI tests.
+- 2026-12-06 · while-we-wait · worked · Focused checks caught moved seasonal cards being excluded from Expansion draws, and the quick tier caught an event-specific name in shared schema code.
