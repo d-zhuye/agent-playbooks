@@ -106,7 +106,9 @@ Code alone doesn't count, and neither does a description of the design.
 The field guide's section 12 lists each source with the date it was checked. Recheck anything
 older than a year before quoting it:
 
-- store badge and device-image rules;
+- store badge and device-image rules (Apple's marketing guidelines ask for its official product
+  bezel, used whole; they forbid home-made device drawings and modified bezels, so show the
+  product as a real capture inside the official bezel, or with no device at all);
 - Core Web Vitals and LCP rules;
 - WCAG criteria;
 - viewport sizes and traffic splits;

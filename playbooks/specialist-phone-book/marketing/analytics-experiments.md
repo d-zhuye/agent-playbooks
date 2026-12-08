@@ -13,7 +13,8 @@ look good but mean little.
 ## What you need to see
 
 The analytics setup (events, tools), the actual data, the question being asked, the traffic
-volume, and the product's privacy commitments.
+volume, and the product's privacy commitments. If collection is off, the data lives in store
+analytics, campaign links and search consoles: say that, and work from them.
 
 ## What you look at first
 
@@ -35,6 +36,9 @@ volume, and the product's privacy commitments.
 - Events that fire twice, or not at all.
 - Personal data collected without need.
 - Store listing experiments misread.
+- Setups with only platform totals: reporting floors, attribution windows, data delay, and a
+  window that ends before buyers can buy are not read as "not converting".
+- A store link assumed to tell the store more than it does (what it actually passes on).
 
 ## Questions you ask before judging
 
