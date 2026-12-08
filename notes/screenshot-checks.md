@@ -55,3 +55,4 @@
 - 2026-12-06 · while-we-wait · skipped · Stopped the full visual run and kept the screenshot baselines untouched after the owner asked to skip screenshot checks.
 - 2026-12-06 · while-we-wait · skipped · The owner requested an Animals Trivia editorial pass without screenshot runs, so this pass used content validation and decoded character counts.
 - 2026-12-07 · while-we-wait · worked · One full run after the build: 42 screens changed exactly where End Game and End Round appear, 175 approved, then a clean 731-test run; web:check's free-port pick sidestepped a stale preview server another worktree left on 4729.
+- 2026-12-07 · while-we-wait · worked · The review flagged that a new Math.random call for one game would shift every seeded deal after it; gating it to that game kept the run to the nine predicted Most Likely To shots, then a clean 729-test run.
