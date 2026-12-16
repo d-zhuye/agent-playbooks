@@ -57,3 +57,4 @@
 - 2026-12-07 · while-we-wait · worked · One full run after the build: 42 screens changed exactly where End Game and End Round appear, 175 approved, then a clean 731-test run; web:check's free-port pick sidestepped a stale preview server another worktree left on 4729.
 - 2026-12-07 · while-we-wait · worked · The review flagged that a new Math.random call for one game would shift every seeded deal after it; gating it to that game kept the run to the nine predicted Most Likely To shots, then a clean 729-test run.
 - 2026-12-16 · while-we-wait · worked · The Trivia guide diff caught the next card peeking through 19 pixels of the subject picker and a two-line question hiding the reader’s antennae on SE, both outside the standalone artwork review.
+- 2026-12-16 · while-we-wait · worked · Shortening the Hot Potato timer instruction changed the shared caption height on every guide card and its Settings preview, so checking both sizes caught all 18 affected screenshots.
