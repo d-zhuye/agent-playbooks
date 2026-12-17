@@ -1,1 +1,2 @@
 - 2026-11-07 · while-we-wait · skipped · Kept the focused power investigation in the existing dated review convention; a broader ledger migration was outside this source audit.
+- 2026-12-06 · while-we-wait · worked · The Categories ledger dropped playtest items for retired prompts and kept one open question about overlap between two superstition topics.
