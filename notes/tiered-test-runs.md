@@ -42,3 +42,4 @@
 - 2026-12-04 · while-we-wait · changed · Related content tests passed outside the sandbox after its pipe restrictions blocked the existing subprocesses from capturing output.
 - 2026-12-04 · while-we-wait · changed · The free Food Trivia update passed typecheck and lint, and its 1,420 changed tests passed outside the sandbox with two workers after the default worker count timed out in UI tests.
 - 2026-12-06 · while-we-wait · worked · Focused checks caught moved seasonal cards being excluded from Expansion draws, and the quick tier caught an event-specific name in shared schema code.
+- 2026-12-17 · while-we-wait · worked · Focused Shop tests reproduced a crash when approval removed the last sample and a partial restore that hid a failed grant before the broader checks ran.
