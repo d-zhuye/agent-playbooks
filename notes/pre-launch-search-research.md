@@ -10,3 +10,4 @@
 - 2026-11-15 · while-we-wait · changed · Ran a web-only pass (seeds, collect, one web search per candidate) to pick six blog topics and a Charades page title, skipping Apple's numbers and the store steps since only web pages were in scope; about 20 minutes.
 - 2026-11-20 · while-we-wait · worked · Paired US autocomplete with separate web searches for the same phrase with and without “app” to distinguish an immediate-play guide from an app recommendation on launch day.
 - 2026-12-18 · while-we-wait · changed · For a live holiday listing, compared weekly peaks with the owner’s actual keywords and public catalog positions, which showed the main seasonal terms were already present and shifted the recommendation to visible placement and a custom page.
+- 2026-12-18 · while-we-wait · worked · Checking Apple’s public app ID in each target storefront before preparing English metadata distinguished existing distribution from regional search and copy controls.
