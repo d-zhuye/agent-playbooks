@@ -34,3 +34,4 @@
 - 2026-12-16 · while-we-wait · worked · After the reading pose was approved, the owner narrowed the redesign to a single game, so the same plan kept the later poses deferred while the independent reviewer checked the three Trivia scenes.
 - 2026-12-16 · while-we-wait · worked · Resuming the park plan against Git showed that the owner had finished four guides, so the independent review focused on six Hot Potato poses and both handoffs.
 - 2026-12-17 · while-we-wait · worked · The shop build (eight stages, one an owner add-on mid-build) got an independent review and a re-review of its fixes before the single wrap-up run; the re-review caught three small gaps the first fixes left, and the squash into build plus wrap-up printed kept.
+- 2026-12-17 · while-we-wait · worked · The two-stage shop build separated Core eligibility from purchase navigation and kept one visual review for the finished flow.
