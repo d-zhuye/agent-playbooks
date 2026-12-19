@@ -44,3 +44,4 @@
 - 2026-12-06 · while-we-wait · worked · Focused checks caught moved seasonal cards being excluded from Expansion draws, and the quick tier caught an event-specific name in shared schema code.
 - 2026-12-17 · while-we-wait · worked · Focused Shop tests reproduced a crash when approval removed the last sample and a partial restore that hid a failed grant before the broader checks ran.
 - 2026-12-17 · while-we-wait · worked · A focused test reproduced the obsolete all-at-once offer for partial owners before the Settings fix.
+- 2026-12-18 · while-we-wait · worked · Running the entire native feedback test file exposed a reset AppState mock that a focused countdown test alone missed.
