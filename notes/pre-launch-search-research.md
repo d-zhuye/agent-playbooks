@@ -11,3 +11,4 @@
 - 2026-11-20 · while-we-wait · worked · Paired US autocomplete with separate web searches for the same phrase with and without “app” to distinguish an immediate-play guide from an app recommendation on launch day.
 - 2026-12-18 · while-we-wait · changed · For a live holiday listing, compared weekly peaks with the owner’s actual keywords and public catalog positions, which showed the main seasonal terms were already present and shifted the recommendation to visible placement and a custom page.
 - 2026-12-18 · while-we-wait · worked · Checking Apple’s public app ID in each target storefront before preparing English metadata distinguished existing distribution from regional search and copy controls.
+- 2026-12-18 · while-we-wait · worked · Reused the US search evidence alongside customer stories and public reviews to pair a named-game opening with a concrete waiting-in-line example for the App Store preview.
