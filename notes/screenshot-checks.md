@@ -61,3 +61,4 @@
 - 2026-12-17 · while-we-wait · worked · The one full run showed new shop baselines saved while the store was still connecting (no prices); a recipe wait for prices and re-approving every shop scenario removed the race, and the closing 803-test run changed only v1.2.0's known Home and Christmas debt.
 - 2026-12-17 · while-we-wait · worked · The failure preview hid the connecting message immediately, so waiting for the price itself fixed a race the general Shop readiness check missed.
 - 2026-12-17 · while-we-wait · worked · Reviewing the Shop dialogs at enlarged text sizes confirmed that Close stays accessible while the purchase action scrolls into view on a small phone.
+- 2026-12-19 · while-we-wait · worked · The real browser hold caught a missed End Game callback after unmount that passed in the mocked router. The new screenshot recipe exercises that hold and checks the last tile remains reachable.
