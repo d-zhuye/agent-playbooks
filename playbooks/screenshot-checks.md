@@ -646,6 +646,11 @@ screens, finish on a clean full run, and not ask you about the expected change.
   `.web.ts` files or `Platform.OS` guards; this is the main Expo setup cost.
 - **Approval hygiene:** never approve a whole "Changed" list wholesale; a shared-style change can
   touch 100+ screens and only some were intended. The wrapper deliberately prints a pick list.
+- **Passing on web is not passing on iPhone.** Three notes found layouts that web checked clean but
+  broke on a real iPhone: nested percentage-positioned SVGs clustering, percentage insets
+  overlapping, and decoration lost after native safe-area measurement. When a layout depends on
+  percentages or on safe-area measurement, place it from measured native coordinates, and add a
+  geometry regression test (or a simulated safe-area capture) beside the screenshots.
 - **Size:** at `scale: 'css'`, about 60 KB per screenshot (~300 screenshots ≈ 17 MB). Fine in git; use
   Git LFS only if the catalog grows into the thousands.
 

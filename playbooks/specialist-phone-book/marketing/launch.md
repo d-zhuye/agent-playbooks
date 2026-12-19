@@ -17,7 +17,9 @@ reached, any press or community contacts, and the date and constraints.
 
 ## What you look at first
 
-1. **Readiness:** store listing, website, support email, privacy policy, analytics working.
+1. **Readiness:** store listing, website, support email, privacy policy, email deliverability
+   (sender domain records), and a day-one scoreboard that exists: with no analytics in the
+   product, that means store-side analytics and campaign links.
 2. **First audience.** Who hears about it first, and how?
 3. **Channels and order:** communities, social media, press, email, friends, launch sites.
 4. **Timing:** the date against holidays, store review times and big events.
@@ -32,6 +34,7 @@ reached, any press or community contacts, and the date and constraints.
 - No press kit or assets ready.
 - Reviews ignored in the first week.
 - A launch on a major holiday or during a big event.
+- A counting window that ends before buyers can buy, such as before the return trips.
 - No way to tell where new users came from.
 
 ## Questions you ask before judging
@@ -42,7 +45,8 @@ reached, any press or community contacts, and the date and constraints.
 
 ## Facts you check instead of recalling
 
-- Current store review times.
+- Current store review times (for an app already approved, updates are reviewed for fixes, not
+  as a first review).
 - Holidays and major events in the target markets around the date.
 
 ## How you measure
