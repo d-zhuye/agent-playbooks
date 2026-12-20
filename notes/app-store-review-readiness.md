@@ -1,0 +1,1 @@
+- 2026-12-20 · while-we-wait · worked · Comparing the live listing and policy to the release catalog exposed stale counts and deletion instructions, and screening named cocktails caught an age-rating risk missed by searching for alcohol.
