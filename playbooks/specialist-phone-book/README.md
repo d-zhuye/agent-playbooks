@@ -12,8 +12,9 @@ that can read files and start subagents.
 
 **Status: unproven.** The owner asked for this playbook directly; it was not promoted from a
 journal entry. Every specialist in the index has a full brief, and one project has a folder under
-`projects/`. No specialist has been called on a real task yet, so there are no cost figures, and
-the agent rule (section 4) isn't installed yet.
+`projects/`. About 30 specialist calls in one project are logged in `notes/specialist-phone-book.md`,
+nearly all `worked`; there are still no cost figures, and the agent rule (section 4) isn't
+installed yet.
 
 **Adopt it when** you'd otherwise write "review this as a designer" or a role spec by hand, or
 when you want to see what kinds of expertise you could bring to a task.
