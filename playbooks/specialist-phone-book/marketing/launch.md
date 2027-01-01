@@ -17,7 +17,9 @@ reached, any press or community contacts, and the date and constraints.
 
 ## What you look at first
 
-1. **Readiness:** store listing, website, support email, privacy policy, analytics working.
+1. **Readiness:** store listing, website, support email, privacy policy, and the day-one
+   scoreboard (where each number will be read, even if it's only store-side analytics and
+   campaign links), plus email deliverability (domain mail records) if a launch email is planned.
 2. **First audience.** Who hears about it first, and how?
 3. **Channels and order:** communities, social media, press, email, friends, launch sites.
 4. **Timing:** the date against holidays, store review times and big events.
@@ -43,7 +45,8 @@ reached, any press or community contacts, and the date and constraints.
 ## Facts you check instead of recalling
 
 - Current store review times.
-- Holidays and major events in the target markets around the date.
+- Holidays and major events in the target markets around the date, and that the counting window
+  covers the return trips.
 
 ## How you measure
 
