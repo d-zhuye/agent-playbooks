@@ -13,3 +13,4 @@
 - 2026-12-18 · while-we-wait · worked · Checking Apple’s public app ID in each target storefront before preparing English metadata distinguished existing distribution from regional search and copy controls.
 - 2026-12-18 · while-we-wait · worked · Reused the US search evidence alongside customer stories and public reviews to pair a named-game opening with a concrete waiting-in-line example for the App Store preview.
 - 2026-12-25 · while-we-wait · worked · Keeping the typed prefix and suggestion order alongside a separate app-ID catalog sample made a reusable iPhone search checklist without treating autocomplete as app rank.
+- 2027-01-01 · REVIEW · no change
