@@ -3,3 +3,4 @@
 - 2026-11-05 · while-we-wait · skipped · Two user-requested image-generation agents used disjoint new artwork folders in the shared checkout, with no app edits; the lead verified original PNG equality, dimensions, reuse and visual continuity.
 - 2026-11-07 · while-we-wait · didn't · Cleanup found three worktrees left in /tmp (tmpfs here, wiped on reboot and aged out after 10 days) from Nov 3–5: the final "remove the worktrees" step never ran, and one held the only copy of an abandoned amusement park prototype; worth saying where worktrees go and to save or discard uncommitted work before removal.
 - 2026-11-10 · while-we-wait · changed · Read-only branch audits and isolated integration protected main while merging three approved branches, but Expo/NativeWind required a local dependency copy rather than the suggested node_modules symlink.
+- 2027-01-01 · REVIEW · no change
