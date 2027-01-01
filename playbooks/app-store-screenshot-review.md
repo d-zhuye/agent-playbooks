@@ -10,8 +10,9 @@ and steps carry over to Google Play with the rules swapped.
 **Adopt it when** an agent has designed or rebuilt the screenshots and you want a check that
 doesn't share its reasoning.
 
-**Unproven.** Written from one project, right after the prompt was drafted and before the
-review had run. Sections 6 and 7 say what is still a guess.
+**Lightly proven.** Written from one project; its first run (2026-11) held acceptance checks 1–4
+and caught things the designer missed. Not yet seen in a second project. Sections 6 and 7 say
+what is still a guess.
 
 ---
 
@@ -277,7 +278,7 @@ is there because one sentence of rationale early in the prompt spoils the cold l
 
 ## 6. Acceptance test
 
-Not yet run. The setup works if:
+Checks 1–4 held on the first run; check 5 is not yet seen. The setup works if:
 
 1. The report's cold notes are dated before any quote from the designer's reasoning, and
    contain at least one misreading or unreadable element. A cold look that finds nothing wrong
