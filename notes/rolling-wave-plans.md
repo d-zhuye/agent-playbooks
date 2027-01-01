@@ -43,3 +43,4 @@
 - 2026-12-19 · while-we-wait · worked · The End Game offer reviewer reproduced a price arriving between the hold and the eligibility check, and a second review confirmed the fix checks availability at both ends of the wait.
 - 2026-12-19 · while-we-wait · changed · For the separate screenshot studio, staged the opening three before the full gallery, checked copy and web captures against 005, and used an independent visual review before freezing 007 in the studio’s existing version folders without app commits.
 - 2026-12-20 · while-we-wait · changed · Handed the App Review plan to Claude with stage 1 detailed and unstarted at the owner’s request, recording the dirty tier baseline so another session can preserve it.
+- 2027-01-01 · REVIEW · refined: SKILL.md and acceptance test now let the owner hold stage 1 (plan-only, 5 notes); README status updated to reflect builds run; per-stage model/effort note left as one-off; Wrap-up change already in place

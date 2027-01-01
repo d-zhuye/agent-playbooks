@@ -30,7 +30,8 @@ Copy [template.md](template.md) to `.superpowers/plans/<yyyy-mm-dd>-<feature>.md
 the record that lasts is the commits and the design docs. Fill in Base (the short hash of HEAD
 before the build's first commit) and Intent from the design. Write every stage as one rough
 line, adding a **Stop** only where Gates calls for one. Then roll the wave for stage 1 (step 2).
-Give the owner the plan's path and its stage names, and start stage 1 in the same turn. Done
+Give the owner the plan's path and its stage names, and start stage 1 in the same turn, unless the owner asked for the plan only: then stop
+after writing it and leave stage 1 detailed and unstarted. Done
 when every stage has a line, stage 1 is detailed and the owner has the path.
 
 When resuming a build, first read the plan whose Branch line names the current branch: it is the

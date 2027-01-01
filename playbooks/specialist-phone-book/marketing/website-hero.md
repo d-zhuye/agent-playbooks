@@ -80,6 +80,10 @@ Code alone doesn't count, and neither does a description of the design.
 - An auto-rotating carousel, an autoplay video carrying the message, or an animated headline.
 - A home-made or oversized store badge used as the main artwork, a tilted 3D phone, or one
   platform's badge with no word for visitors on the other platform.
+- A home-drawn device frame round the product screen, or words requested inside generated art.
+  Show a real capture. A frame is fine only as the store's official bezel used whole (Apple's
+  marketing guidelines, checked 2026-11-18, forbid drawn, cropped or tilted ones). Leave art
+  prompts to the project's own style rules.
 - A lazy-loaded or heavy hero image, or layout shift from late banners, fonts or images.
 - Proof that pushes the promise off a phone's first screen, or urgency and counters that aren't
   real.

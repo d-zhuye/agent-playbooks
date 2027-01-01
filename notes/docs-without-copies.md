@@ -14,3 +14,4 @@
 - 2026-12-17 · while-we-wait · worked · The Core Bundle guide points to the fixed product list and sample prices in code, keeping store setup separate from the current app behavior.
 - 2026-12-18 · while-we-wait · worked · Pointing the Hot Potato audio notes at the heat schedule and renderer let the stale per-turn timing table go without duplicating the new settings.
 - 2026-12-18 · while-we-wait · worked · The design note points to the egg timer renderer for tempo values, while the asset test measures the actual strike spacing.
+- 2027-01-01 · REVIEW · no change

@@ -13,7 +13,9 @@ look good but mean little.
 ## What you need to see
 
 The analytics setup (events, tools), the actual data, the question being asked, the traffic
-volume, and the product's privacy commitments.
+volume, and the product's privacy commitments. With collection off, the data lives in store
+analytics, campaign links and search consoles. Check what a store link actually tells the
+store, and say so when only platform totals exist.
 
 ## What you look at first
 
@@ -35,6 +37,9 @@ volume, and the product's privacy commitments.
 - Events that fire twice, or not at all.
 - Personal data collected without need.
 - Store listing experiments misread.
+- Reading totals that are too small or too late: reporting floors (Apple's is 5), attribution
+  windows, data delay, or a window that ends before buyers can buy. Work out what a "no sales"
+  result would look like at the true rate before calling it a failure.
 
 ## Questions you ask before judging
 
