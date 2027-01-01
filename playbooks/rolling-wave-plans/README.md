@@ -10,8 +10,9 @@ can follow it as a plain file.
 
 **Status: unproven.** The owner asked for this playbook directly. It grew out of the journal
 entry "Detailed plans lock builds into early guesses", now folded in here, and one project's
-build run from a plain stage outline. The skill itself hasn't run a full build yet, so the
-figures below come from that outline.
+build run from a plain stage outline. Since then the skill has run many builds in one project (Nov–Dec 2026), each reaching its
+merge Stop with the independent review catching faults the stage checks missed. The timing
+figures below still come from the outline.
 
 **Adopt it when** a design is agreed and the build will take more than one sitting. This matters
 most with superpowers, whose brainstorming hands off to writing-plans by default. Skip it for a
@@ -134,7 +135,7 @@ going on.
 1. **Unprompted start.** With the rule installed, agree a small design in brainstorming and say
    "build it". Without being told about the skill, the agent writes the plan, with Base and Intent
    filled, every stage on one line, stage 1 detailed and stage 2 next. It gives the path and stage
-   names and starts stage 1 in the same turn. No writing-plans plan appears. Stages prefer thin
+   names and starts stage 1 in the same turn (unless the owner asked for the plan only). No writing-plans plan appears. Stages prefer thin
    end-to-end behaviors, with the smallest complete path working first; a necessary preparatory
    stage names what it enables and has its own check.
 2. **Stage close.** After stage 1:
