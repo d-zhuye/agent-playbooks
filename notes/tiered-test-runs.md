@@ -46,3 +46,4 @@
 - 2026-12-17 · while-we-wait · worked · A focused test reproduced the obsolete all-at-once offer for partial owners before the Settings fix.
 - 2026-12-18 · while-we-wait · worked · Running the entire native feedback test file exposed a reset AppState mock that a focused countdown test alone missed.
 - 2026-12-18 · while-we-wait · worked · The focused audio tests exposed a truncated strike at the slower tempo, so the renderer now omits strikes after the latest possible freeze.
+- 2027-01-01 · REVIEW · refined: added gotcha on subprocess tests failing only in agent sandbox (4 notes) and on related-test selection missing fs/child-process reads; pins unchanged

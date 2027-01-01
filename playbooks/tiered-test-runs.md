@@ -193,6 +193,12 @@ In a scratch project with the setup installed, and two modules `a.js` and `b.js`
   after an App Store rejection. Read `jest.config.js` before removing `--coverage`.
 - **lint-staged runs once per glob.** A command that checks the whole project goes in a function
   entry (`() => 'npm run data:check'`), or it runs once per staged file.
+- **Tests that spawn subprocesses can fail only inside an agent sandbox.** Sandbox pipe
+  restrictions stopped existing subprocesses (content pipeline, catalog checks) from capturing
+  output; the same tests passed when rerun outside the sandbox. If only subprocess-based tests
+  fail, rerun outside the sandbox before debugging. Related-test selection also can't see files a
+  test reads through the file system or a child process, so the full check before hand-back
+  still matters for such tests.
 - **Agent worktrees lack `node_modules`.** A fresh `git worktree` has no dependencies. Symlink the
   main checkout's `node_modules` (and never commit the link) or run `npm ci` there.
 
